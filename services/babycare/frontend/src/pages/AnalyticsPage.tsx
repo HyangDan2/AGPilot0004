@@ -121,7 +121,7 @@ export const AnalyticsPage: React.FC = () => {
         <div className="text-xs text-emerald-900 space-y-1">
           <p className="font-bold text-sm">개인정보 안심 모드 (Zero-Persistence)</p>
           <p className="text-emerald-800 leading-relaxed">
-            업로드된 통계 데이터는 HD²LAB 서버 DB에 저장되지 않고, 오직 고객님의 <strong>브라우저 로컬 저장소에만 안전하게 보관</strong>됩니다.
+            업로드된 통계 데이터는 HD2Lab 서버 DB에 저장되지 않고, 오직 고객님의 <strong>브라우저 로컬 저장소에만 안전하게 보관</strong>됩니다.
             새로고침 후에도 기록이 유지되며 언제든 즉시 삭제할 수 있습니다.
           </p>
         </div>

@@ -29,7 +29,7 @@ export const AIAssistantPage: React.FC = () => {
       id: 'welcome',
       role: 'assistant',
       content:
-        '안녕하세요! HD²LAB BabyCare 육아 AI 도우미 **향단이(HyangDani Baby AI)**입니다.\n\n대한민국 질병관리청, 보건복지부, 대한소아청소년과학회의 공인 표준 지침을 바탕으로 신뢰할 수 있는 육아 정보를 안내해 드립니다.\n궁금하신 점을 편하게 물어보세요!',
+        '안녕하세요! HD2Lab BabyCare 육아 AI 도우미 **향단이(HyangDani Baby AI)**입니다.\n\n대한민국 질병관리청, 보건복지부, 대한소아청소년과학회의 공인 표준 지침을 바탕으로 신뢰할 수 있는 육아 정보를 안내해 드립니다.\n궁금하신 점을 편하게 물어보세요!',
       created_at: new Date().toISOString(),
     },
   ]);
