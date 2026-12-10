@@ -535,7 +535,7 @@ export const FamilyPage: React.FC = () => {
       <div className="rounded-3xl bg-white p-6 shadow-sm border border-slate-100">
         <h3 className="font-bold text-slate-900 text-base mb-2">개인정보 및 데이터 관리</h3>
         <p className="text-xs text-slate-500 mb-4 leading-relaxed">
-          HD²LAB BabyCare는 만 14세 미만 아동의 건강 및 성장 기록을 최고 수준의 접근 제어로 보호합니다. 언제든지 아이의 전체 기록 데이터를 내보내거나 백업할 수 있습니다.
+          HD2Lab BabyCare는 만 14세 미만 아동의 건강 및 성장 기록을 최고 수준의 접근 제어로 보호합니다. 언제든지 아이의 전체 기록 데이터를 내보내거나 백업할 수 있습니다.
         </p>
 
         <button

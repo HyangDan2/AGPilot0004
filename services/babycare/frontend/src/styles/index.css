@@ -43,7 +43,7 @@
 
 html,
 body {
-  font-family: 'Pretendard', Arial, 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   background-color: var(--bg);
   color: var(--text);
   min-height: 100vh;

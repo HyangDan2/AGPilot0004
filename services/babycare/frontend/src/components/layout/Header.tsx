@@ -250,7 +250,7 @@ export const Header: React.FC<{ onOpenAddChild?: () => void }> = ({ onOpenAddChi
         {otpStep === 'email' ? (
           <form onSubmit={handleRequestOtp} className="space-y-4">
             <p className="text-xs text-[#68627A] leading-relaxed">
-              HD²LAB 메일 발송 서버를 통해 6자리 일회용 인증 번호를 보내드립니다. 별도 비밀번호 없이 가족 공유 기능을 사용할 수 있습니다.
+              HD2Lab 메일 발송 서버를 통해 6자리 일회용 인증 번호를 보내드립니다. 별도 비밀번호 없이 가족 공유 기능을 사용할 수 있습니다.
             </p>
             <div>
               <label className="block text-xs font-bold text-[#1D192B] mb-1">이메일 주소</label>
